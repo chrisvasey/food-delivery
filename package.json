@@ -1,0 +1,11 @@
+{
+  "name": "food-delivery",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev": "bun run --cwd backend dev & bun run --cwd frontend dev",
+    "seed": "bun run --cwd backend seed",
+    "build": "bun run --cwd frontend build"
+  }
+}
